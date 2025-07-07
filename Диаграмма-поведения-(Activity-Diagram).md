@@ -1,0 +1,1 @@
+Диаграмма поведения (Activity Diagram)
